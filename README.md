@@ -37,7 +37,7 @@ During exploratory checks in SQL Server, **380 sales rows** were found linked to
 ## SQL Validation & Analytics (`6` Core Queries)
 All dashboard metrics were independently verified in SSMS against source tables[cite: 18]:
 
-![SQL Queries 01 - 02](images/sql-queries-01-02.png)
+![SQL-Queries-01-02](images/Sql-Queries-01-02.jpeg)
 ![SQL Queries 03 - 04](images/sql_queries_03_04.png)
 ![SQL Queries 05 - 06](images/sql_queries_05_06.png)
 
