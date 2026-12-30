@@ -20,7 +20,7 @@ An end-to-end Business Intelligence and Data Analytics project built from scratc
 
 | Sales & Profit Overview | Returns Analysis |
 | :---: | :---: |
-| ![Sales-Profit-Overview](images/sales-profit-overview.png) | ![Returns Analysis](images/returns-analysis.png) |
+| ![Sales-Profit-Overview](images/Sales-Profit-Overview.png) | ![Returns Analysis](images/returns-analysis.png) |
 
 | Actual vs Target | Customers & Orders |
 | :---: | :---: |
