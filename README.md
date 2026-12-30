@@ -20,16 +20,16 @@ An end-to-end Business Intelligence and Data Analytics project built from scratc
 
 | Sales & Profit Overview | Returns Analysis |
 | :---: | :---: |
-| ![Sales & Profit Overview](images/Sales%20%26%20Profit%20Overview.png) | ![Returns Analysis](images/Returns%20Analysis.png) |
+| ![Sales & Profit Overview](images/sales-profit-overview.png) | ![Returns Analysis](images/returns-analysis.png) |
 
 | Actual vs Target | Customers & Orders |
 | :---: | :---: |
-| ![Actual vs Target](images/Actual%20vs%20Target.png) | ![Customers & Orders](images/Customers%20%26%20Orders.png) |
+| ![Actual vs Target](images/actual-vs-target.png) | ![Customers & Orders](images/customers-orders.png) |
 
-1. **Sales & Profit Overview (`Sales & Profit Overview.png`):** High-level KPIs, profit by category, revenue by country, monthly revenue vs. profit trend, and category-to-subcategory profitability matrix[cite: 20].
-2. **Returns Analysis (`Returns Analysis.png`):** Return rate and total returns tracked by country, top 10 returned subcategories, and monthly return trends[cite: 21].
-3. **Actual vs Target (`Actual vs Target.png`):** Revenue and profit variance and attainment (`90.91%`) tracked against baseline/illustrative portfolio modeling targets[cite: 22].
-4. **Customers & Orders (`Customers & Orders.png`):** Unique customers (`18K`), order volume by category/subcategory, monthly order trends, top products by orders (`Water Bottle - 30 oz.`) and profit (`Mountain-200 Black, 46`), and customer breakdown by gender[cite: 19].
+1. **Sales & Profit Overview:** High-level KPIs, profit by category, revenue by country, monthly revenue vs. profit trend, and category-to-subcategory profitability matrix.
+2. **Returns Analysis:** Return rate and total returns tracked by country, top 10 returned subcategories, and monthly return trends.
+3. **Actual vs Target:** Revenue and profit variance and attainment (`90.91%`) tracked against baseline/illustrative portfolio modeling targets.
+4. **Customers & Orders:** Unique customers (`18K`), order volume by category/subcategory, monthly order trends, top products by orders and profit, and customer breakdown by gender.
 
 ---
 
