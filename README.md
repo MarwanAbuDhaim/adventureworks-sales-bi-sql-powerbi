@@ -37,9 +37,11 @@ During exploratory checks in SQL Server, **380 sales rows** were found linked to
 ## SQL Validation & Analytics (`6` Core Queries)
 All dashboard metrics were independently verified in SSMS against source tables[cite: 18]:
 
-![SQL-Queries-01-02](images/Sql-Queries-01-02.jpeg)
-![SQL Queries 03 - 04](images/sql_queries_03_04.png)
-![SQL Queries 05 - 06](images/sql_queries_05_06.png)
+![SQL-Queries-01-02](SQL-Queries-01-02.jpeg)
+![SQL Queries 03 - 04](SQL%20Queries%2003%20-%2004.jpeg)
+![SQL Queries 05 - 06](SQL%20Queries%2005%20-%2006.jpeg)
+
+
 
 1. **KPI Validation Against Power BI DAX:** Verifies `TotalUnitSold`, `TotalOrders`, `TotalRevenue`, `TotalCost`, and `TotalProfit`.
 2. **Top Products by Revenue & Profit:** Ranks products by total profit alongside revenue and units sold.
