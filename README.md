@@ -18,9 +18,9 @@ An end-to-end Business Intelligence and Data Analytics project built from scratc
 
 ## Dashboard Pages (Power BI)
 
-![Sales-Profit-Overview](Sales-Profit-Overview.png) ![Returns Analysis](Returns%20Analysis.png)
+ ![Customers & Orders](Customers%20%26%20Orders.png) ![Sales-Profit-Overview](Sales-Profit-Overview.png)
 
-![Actual vs Target](Actual%20vs%20Target.png) ![Customers & Orders](Customers%20%26%20Orders.png)
+![Returns Analysis](Returns%20Analysis.png) ![Actual vs Target](Actual%20vs%20Target.png) 
 
 1. **Sales & Profit Overview:** High-level KPIs, profit by category, revenue by country, monthly revenue vs. profit trend, and category-to-subcategory profitability matrix.
 2. **Returns Analysis:** Return rate and total returns tracked by country, top 10 returned subcategories, and monthly return trends.
